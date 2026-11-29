@@ -144,7 +144,7 @@
    "month": 11,
    "name": "Nov",
    "cur_days": 10,
-   "cur_in": 2.46,
+   "cur_in": 1.99,
    "avg_days": 9.3,
    "avg_in": 3.66,
    "min_days": 3,
@@ -226,12 +226,12 @@
   {
    "year": 2026,
    "days": 168,
-   "inches": 45.63
+   "inches": 45.17
   }
  ],
  "ytd": {
   "days": 168,
-  "inches": 45.63,
+  "inches": 45.17,
   "avg_days": 157,
   "avg_inches": 46.71,
   "min_days": 121,
@@ -239,7 +239,7 @@
   "min_inches": 25.12,
   "max_inches": 58.68,
   "z_days": 0.65,
-  "z_inches": -0.12,
+  "z_inches": -0.17,
   "rank_days": 2,
   "rank_inches": 8,
   "n_years": 12,
