@@ -1,13 +1,13 @@
 {
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "location": "LaGrange, Georgia",
  "latitude": 33.0362,
  "longitude": -85.0313,
  "source": "Open-Meteo archive (ERA5 reanalysis)",
  "wet_day_threshold_in": 0.01,
  "current_year": 2026,
- "data_through": "2026-11-28",
- "through_label": "Nov 28",
+ "data_through": "2026-11-29",
+ "through_label": "Nov 29",
  "baseline_label": "2015\u20132025",
  "months": [
   {
@@ -143,8 +143,8 @@
   {
    "month": 11,
    "name": "Nov",
-   "cur_days": 9,
-   "cur_in": 1.68,
+   "cur_days": 10,
+   "cur_in": 2.46,
    "avg_days": 9.3,
    "avg_in": 3.66,
    "min_days": 3,
@@ -175,8 +175,8 @@
   },
   {
    "year": 2016,
-   "days": 120,
-   "inches": 24.43
+   "days": 121,
+   "inches": 25.12
   },
   {
    "year": 2017,
@@ -195,8 +195,8 @@
   },
   {
    "year": 2020,
-   "days": 163,
-   "inches": 52.57
+   "days": 164,
+   "inches": 53.95
   },
   {
    "year": 2021,
@@ -205,8 +205,8 @@
   },
   {
    "year": 2022,
-   "days": 157,
-   "inches": 44.05
+   "days": 158,
+   "inches": 44.09
   },
   {
    "year": 2023,
@@ -225,21 +225,21 @@
   },
   {
    "year": 2026,
-   "days": 167,
-   "inches": 44.85
+   "days": 168,
+   "inches": 45.63
   }
  ],
  "ytd": {
-  "days": 167,
-  "inches": 44.85,
-  "avg_days": 156.7,
-  "avg_inches": 46.52,
-  "min_days": 120,
+  "days": 168,
+  "inches": 45.63,
+  "avg_days": 157,
+  "avg_inches": 46.71,
+  "min_days": 121,
   "max_days": 195,
-  "min_inches": 24.43,
+  "min_inches": 25.12,
   "max_inches": 58.68,
-  "z_days": 0.6,
-  "z_inches": -0.19,
+  "z_days": 0.65,
+  "z_inches": -0.12,
   "rank_days": 2,
   "rank_inches": 8,
   "n_years": 12,
