@@ -157,7 +157,7 @@
    "month": 12,
    "name": "Dec",
    "cur_days": 3,
-   "cur_in": 0.58,
+   "cur_in": 0.61,
    "avg_days": 13.2,
    "avg_in": 5.44,
    "min_days": 9,
@@ -226,12 +226,12 @@
   {
    "year": 2026,
    "days": 171,
-   "inches": 45.8
+   "inches": 45.83
   }
  ],
  "ytd": {
   "days": 171,
-  "inches": 45.8,
+  "inches": 45.83,
   "avg_days": 159.5,
   "avg_inches": 47.72,
   "min_days": 125,
@@ -257,6 +257,6 @@
  },
  "driest_gap": {
   "name": "Dec",
-  "gap": -4.86
+  "gap": -4.83
  }
 }
