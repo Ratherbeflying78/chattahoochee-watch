@@ -157,7 +157,7 @@
    "month": 12,
    "name": "Dec",
    "cur_days": 5,
-   "cur_in": 1.56,
+   "cur_in": 1.66,
    "avg_days": 13.2,
    "avg_in": 5.44,
    "min_days": 9,
@@ -226,12 +226,12 @@
   {
    "year": 2026,
    "days": 173,
-   "inches": 46.78
+   "inches": 46.89
   }
  ],
  "ytd": {
   "days": 173,
-  "inches": 46.78,
+  "inches": 46.89,
   "avg_days": 160.7,
   "avg_inches": 47.89,
   "min_days": 126,
@@ -239,7 +239,7 @@
   "min_inches": 28.33,
   "max_inches": 59.93,
   "z_days": 0.72,
-  "z_inches": -0.13,
+  "z_inches": -0.12,
   "rank_days": 2,
   "rank_inches": 8,
   "n_years": 12,
@@ -257,6 +257,6 @@
  },
  "driest_gap": {
   "name": "Dec",
-  "gap": -3.88
+  "gap": -3.78
  }
 }
