@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "location": "LaGrange, Georgia",
  "latitude": 33.0362,
  "longitude": -85.0313,
  "source": "Open-Meteo archive (ERA5 reanalysis)",
  "wet_day_threshold_in": 0.01,
  "current_year": 2026,
- "data_through": "2026-12-10",
- "through_label": "Dec 10",
+ "data_through": "2026-12-11",
+ "through_label": "Dec 11",
  "baseline_label": "2015\u20132025",
  "months": [
   {
@@ -156,8 +156,8 @@
   {
    "month": 12,
    "name": "Dec",
-   "cur_days": 7,
-   "cur_in": 1.79,
+   "cur_days": 6,
+   "cur_in": 1.77,
    "avg_days": 13.2,
    "avg_in": 5.44,
    "min_days": 9,
@@ -171,7 +171,7 @@
   {
    "year": 2015,
    "days": 159,
-   "inches": 47.46
+   "inches": 47.47
   },
   {
    "year": 2016,
@@ -185,13 +185,13 @@
   },
   {
    "year": 2018,
-   "days": 202,
-   "inches": 59.75
+   "days": 203,
+   "inches": 59.76
   },
   {
    "year": 2019,
-   "days": 158,
-   "inches": 42.77
+   "days": 159,
+   "inches": 42.83
   },
   {
    "year": 2020,
@@ -200,13 +200,13 @@
   },
   {
    "year": 2021,
-   "days": 165,
-   "inches": 52.47
+   "days": 166,
+   "inches": 53.66
   },
   {
    "year": 2022,
-   "days": 164,
-   "inches": 45.82
+   "days": 165,
+   "inches": 46.11
   },
   {
    "year": 2023,
@@ -215,8 +215,8 @@
   },
   {
    "year": 2024,
-   "days": 145,
-   "inches": 50.87
+   "days": 146,
+   "inches": 51.71
   },
   {
    "year": 2025,
@@ -225,21 +225,21 @@
   },
   {
    "year": 2026,
-   "days": 175,
-   "inches": 47.01
+   "days": 174,
+   "inches": 47.0
   }
  ],
  "ytd": {
-  "days": 175,
-  "inches": 47.01,
-  "avg_days": 162.2,
-  "avg_inches": 48.66,
+  "days": 174,
+  "inches": 47.0,
+  "avg_days": 162.6,
+  "avg_inches": 48.87,
   "min_days": 126,
-  "max_days": 202,
+  "max_days": 203,
   "min_inches": 28.33,
   "max_inches": 61.03,
-  "z_days": 0.74,
-  "z_inches": -0.19,
+  "z_days": 0.65,
+  "z_inches": -0.21,
   "rank_days": 2,
   "rank_inches": 8,
   "n_years": 12,
@@ -257,6 +257,6 @@
  },
  "driest_gap": {
   "name": "Dec",
-  "gap": -3.65
+  "gap": -3.67
  }
 }
