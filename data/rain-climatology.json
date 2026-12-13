@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-12",
+ "generated": "2026-12-13",
  "location": "LaGrange, Georgia",
  "latitude": 33.0362,
  "longitude": -85.0313,
  "source": "Open-Meteo archive (ERA5 reanalysis)",
  "wet_day_threshold_in": 0.01,
  "current_year": 2026,
- "data_through": "2026-12-12",
- "through_label": "Dec 12",
+ "data_through": "2026-12-13",
+ "through_label": "Dec 13",
  "baseline_label": "2015\u20132025",
  "months": [
   {
@@ -156,8 +156,8 @@
   {
    "month": 12,
    "name": "Dec",
-   "cur_days": 6,
-   "cur_in": 1.77,
+   "cur_days": 7,
+   "cur_in": 1.79,
    "avg_days": 13.2,
    "avg_in": 5.44,
    "min_days": 9,
@@ -175,8 +175,8 @@
   },
   {
    "year": 2016,
-   "days": 126,
-   "inches": 28.33
+   "days": 127,
+   "inches": 29.05
   },
   {
    "year": 2017,
@@ -185,18 +185,18 @@
   },
   {
    "year": 2018,
-   "days": 203,
-   "inches": 59.76
+   "days": 204,
+   "inches": 59.77
   },
   {
    "year": 2019,
-   "days": 160,
-   "inches": 43.23
+   "days": 161,
+   "inches": 45.84
   },
   {
    "year": 2020,
-   "days": 169,
-   "inches": 55.39
+   "days": 170,
+   "inches": 55.52
   },
   {
    "year": 2021,
@@ -206,7 +206,7 @@
   {
    "year": 2022,
    "days": 166,
-   "inches": 46.14
+   "inches": 46.15
   },
   {
    "year": 2023,
@@ -220,26 +220,26 @@
   },
   {
    "year": 2025,
-   "days": 163,
-   "inches": 41.37
+   "days": 164,
+   "inches": 41.46
   },
   {
    "year": 2026,
-   "days": 174,
-   "inches": 47.0
+   "days": 175,
+   "inches": 47.01
   }
  ],
  "ytd": {
-  "days": 174,
-  "inches": 47.0,
-  "avg_days": 163,
-  "avg_inches": 48.94,
-  "min_days": 126,
-  "max_days": 203,
-  "min_inches": 28.33,
+  "days": 175,
+  "inches": 47.01,
+  "avg_days": 163.5,
+  "avg_inches": 49.27,
+  "min_days": 127,
+  "max_days": 204,
+  "min_inches": 29.05,
   "max_inches": 61.03,
-  "z_days": 0.62,
-  "z_inches": -0.22,
+  "z_days": 0.65,
+  "z_inches": -0.26,
   "rank_days": 2,
   "rank_inches": 8,
   "n_years": 12,
@@ -257,6 +257,6 @@
  },
  "driest_gap": {
   "name": "Dec",
-  "gap": -3.67
+  "gap": -3.65
  }
 }
