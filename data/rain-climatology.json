@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-15",
  "location": "LaGrange, Georgia",
  "latitude": 33.0362,
  "longitude": -85.0313,
  "source": "Open-Meteo archive (ERA5 reanalysis)",
  "wet_day_threshold_in": 0.01,
  "current_year": 2026,
- "data_through": "2026-12-13",
- "through_label": "Dec 13",
+ "data_through": "2026-12-15",
+ "through_label": "Dec 15",
  "baseline_label": "2015\u20132025",
  "months": [
   {
@@ -156,8 +156,8 @@
   {
    "month": 12,
    "name": "Dec",
-   "cur_days": 7,
-   "cur_in": 1.79,
+   "cur_days": 9,
+   "cur_in": 2.34,
    "avg_days": 13.2,
    "avg_in": 5.44,
    "min_days": 9,
@@ -170,13 +170,13 @@
  "ytd_by_year": [
   {
    "year": 2015,
-   "days": 159,
-   "inches": 47.47
+   "days": 160,
+   "inches": 47.66
   },
   {
    "year": 2016,
-   "days": 127,
-   "inches": 29.05
+   "days": 128,
+   "inches": 29.29
   },
   {
    "year": 2017,
@@ -185,18 +185,18 @@
   },
   {
    "year": 2018,
-   "days": 204,
-   "inches": 59.77
+   "days": 206,
+   "inches": 60.38
   },
   {
    "year": 2019,
    "days": 161,
-   "inches": 45.84
+   "inches": 45.85
   },
   {
    "year": 2020,
-   "days": 170,
-   "inches": 55.52
+   "days": 171,
+   "inches": 55.91
   },
   {
    "year": 2021,
@@ -205,8 +205,8 @@
   },
   {
    "year": 2022,
-   "days": 166,
-   "inches": 46.15
+   "days": 168,
+   "inches": 47.8
   },
   {
    "year": 2023,
@@ -220,28 +220,28 @@
   },
   {
    "year": 2025,
-   "days": 164,
-   "inches": 41.46
+   "days": 165,
+   "inches": 41.78
   },
   {
    "year": 2026,
-   "days": 175,
-   "inches": 47.01
+   "days": 177,
+   "inches": 47.56
   }
  ],
  "ytd": {
-  "days": 175,
-  "inches": 47.01,
-  "avg_days": 163.5,
-  "avg_inches": 49.27,
-  "min_days": 127,
-  "max_days": 204,
-  "min_inches": 29.05,
+  "days": 177,
+  "inches": 47.56,
+  "avg_days": 164.2,
+  "avg_inches": 49.58,
+  "min_days": 128,
+  "max_days": 206,
+  "min_inches": 29.29,
   "max_inches": 61.03,
-  "z_days": 0.65,
-  "z_inches": -0.26,
+  "z_days": 0.72,
+  "z_inches": -0.24,
   "rank_days": 2,
-  "rank_inches": 8,
+  "rank_inches": 9,
   "n_years": 12,
   "verdict_days": "Slightly above normal",
   "verdict_inches": "Normal"
@@ -257,6 +257,6 @@
  },
  "driest_gap": {
   "name": "Dec",
-  "gap": -3.65
+  "gap": -3.1
  }
 }
