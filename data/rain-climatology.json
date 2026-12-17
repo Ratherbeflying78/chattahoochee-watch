@@ -157,7 +157,7 @@
    "month": 12,
    "name": "Dec",
    "cur_days": 9,
-   "cur_in": 2.83,
+   "cur_in": 2.84,
    "avg_days": 13.2,
    "avg_in": 5.44,
    "min_days": 9,
@@ -257,6 +257,6 @@
  },
  "driest_gap": {
   "name": "Dec",
-  "gap": -2.61
+  "gap": -2.6
  }
 }
