@@ -157,7 +157,7 @@
    "month": 12,
    "name": "Dec",
    "cur_days": 12,
-   "cur_in": 4.73,
+   "cur_in": 4.78,
    "avg_days": 13.2,
    "avg_in": 5.44,
    "min_days": 9,
@@ -226,12 +226,12 @@
   {
    "year": 2026,
    "days": 180,
-   "inches": 49.95
+   "inches": 50.0
   }
  ],
  "ytd": {
   "days": 180,
-  "inches": 49.95,
+  "inches": 50.0,
   "avg_days": 167.7,
   "avg_inches": 51.2,
   "min_days": 130,
