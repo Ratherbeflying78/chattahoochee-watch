@@ -226,12 +226,12 @@
   {
    "year": 2026,
    "days": 180,
-   "inches": 49.99
+   "inches": 50.0
   }
  ],
  "ytd": {
   "days": 180,
-  "inches": 49.99,
+  "inches": 50.0,
   "avg_days": 168.1,
   "avg_inches": 51.34,
   "min_days": 131,
