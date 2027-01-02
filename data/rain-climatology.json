@@ -1,20 +1,20 @@
 {
- "generated": "2027-01-01",
+ "generated": "2027-01-02",
  "location": "LaGrange, Georgia",
  "latitude": 33.0362,
  "longitude": -85.0313,
  "source": "Open-Meteo archive (ERA5 reanalysis)",
  "wet_day_threshold_in": 0.01,
  "current_year": 2027,
- "data_through": "2027-01-01",
- "through_label": "Jan 1",
+ "data_through": "2027-01-02",
+ "through_label": "Jan 2",
  "baseline_label": "2015\u20132026",
  "months": [
   {
    "month": 1,
    "name": "Jan",
-   "cur_days": 0,
-   "cur_in": 0.0,
+   "cur_days": 1,
+   "cur_in": 0.2,
    "avg_days": 12,
    "avg_in": 4.92,
    "min_days": 8,
@@ -170,8 +170,8 @@
  "ytd_by_year": [
   {
    "year": 2015,
-   "days": 1,
-   "inches": 0.03
+   "days": 2,
+   "inches": 0.24
   },
   {
    "year": 2016,
@@ -180,8 +180,8 @@
   },
   {
    "year": 2017,
-   "days": 1,
-   "inches": 0.96
+   "days": 2,
+   "inches": 4.24
   },
   {
    "year": 2018,
@@ -190,13 +190,13 @@
   },
   {
    "year": 2019,
-   "days": 1,
-   "inches": 0.67
+   "days": 2,
+   "inches": 1.19
   },
   {
    "year": 2020,
-   "days": 0,
-   "inches": 0.0
+   "days": 1,
+   "inches": 0.76
   },
   {
    "year": 2021,
@@ -205,13 +205,13 @@
   },
   {
    "year": 2022,
-   "days": 1,
-   "inches": 0.19
+   "days": 2,
+   "inches": 1.35
   },
   {
    "year": 2023,
-   "days": 1,
-   "inches": 0.02
+   "days": 2,
+   "inches": 0.74
   },
   {
    "year": 2024,
@@ -225,43 +225,43 @@
   },
   {
    "year": 2026,
-   "days": 0,
-   "inches": 0.0
+   "days": 1,
+   "inches": 0.73
   },
   {
    "year": 2027,
-   "days": 0,
-   "inches": 0.0
+   "days": 1,
+   "inches": 0.2
   }
  ],
  "ytd": {
-  "days": 0,
-  "inches": 0.0,
-  "avg_days": 0.5,
-  "avg_inches": 0.26,
+  "days": 1,
+  "inches": 0.2,
+  "avg_days": 1.1,
+  "avg_inches": 0.88,
   "min_days": 0,
-  "max_days": 1,
+  "max_days": 2,
   "min_inches": 0.0,
-  "max_inches": 1.29,
-  "z_days": -1.0,
-  "z_inches": -0.61,
-  "rank_days": 13,
-  "rank_inches": 13,
+  "max_inches": 4.24,
+  "z_days": -0.1,
+  "z_inches": -0.6,
+  "rank_days": 9,
+  "rank_inches": 9,
   "n_years": 13,
-  "verdict_days": "Notably drier than normal",
+  "verdict_days": "Normal",
   "verdict_inches": "Slightly below normal"
  },
  "wettest": {
   "name": "Jan",
-  "cur_in": 0.0,
+  "cur_in": 0.2,
   "avg_in": 4.92
  },
  "wettest_gap": {
   "name": "Jan",
-  "gap": -4.92
+  "gap": -4.72
  },
  "driest_gap": {
   "name": "Jan",
-  "gap": -4.92
+  "gap": -4.72
  }
 }
